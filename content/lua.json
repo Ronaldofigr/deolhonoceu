@@ -1,7 +1,7 @@
 {
-  "fase": "Quarto Minguante",
-  "faseEn": "Last quarter moon",
-  "iluminacao": 46,
+  "fase": "Lua Minguante",
+  "faseEn": "Waning crescent moon",
+  "iluminacao": 44,
   "proximaFase": "Lua Nova",
   "proximaFaseData": "2026-12-08",
   "evento": "Chuva de meteoros Gemínidas (pico)",
@@ -9,6 +9,6 @@
   "nomeCultural": "Lua Fria",
   "mes": 12,
   "atualizadoEm": "2026-12-01",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Moon_nearside.jpg/800px-Moon_nearside.jpg",
-  "imagemCredito": "NASA / Goddard Space Flight Center / Arizona State University"
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Chang%27e_5_lunar_orbiter_image_of_the_Moon.jpg/1280px-Chang%27e_5_lunar_orbiter_image_of_the_Moon.jpg",
+  "imagemCredito": "CNSA / Chang'e 5"
 }
