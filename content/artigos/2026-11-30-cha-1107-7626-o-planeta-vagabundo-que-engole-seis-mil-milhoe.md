@@ -1,5 +1,5 @@
 ---
-title: "Cha 1107-7626: o planeta vagabundo que engole seis mil milhões de toneladas por segundo"
+title: "Cha 1107-7626: o planeta solitário que engole seis mil milhões de toneladas por segundo"
 titleEn: "Cha 1107-7626: the rogue planet swallowing six billion tonnes per second"
 titleEs: "Cha 1107-7626: el planeta vagabundo que engulle seis mil millones de toneladas por segundo"
 category: "Astronomia"
