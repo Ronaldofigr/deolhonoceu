@@ -15,7 +15,7 @@ aiGenerated: false
 humanReviewed: true
 ---
 
-Os sistemas binários de raios X de alta massa (HMXBs) combinam uma estrela supergigante com um objeto compacto — estrela de neutrões ou buraco negro. Muitos estão envolvidos numa espessa poeira resultante da interação entre os dois componentes, o que dificulta a identificação da natureza do objeto compacto.
+Os sistemas binários de raios X de alta massa (HMXBs) combinam uma estrela supergigante com um objeto compacto, estrela de neutrões ou buraco negro. Muitos estão envolvidos numa espessa poeira resultante da interação entre os dois componentes, o que dificulta a identificação da natureza do objeto compacto.
 
 O Chandra, graças à sua elevada resolução angular e à capacidade dos raios X duros de atravessar poeira, observou um dos HMXBs mais obscuros conhecidos: IGR J16318-4848, descoberto em 2003 pelo satélite INTEGRAL. O sistema tem um período orbital de cerca de 80 dias e está rodeado por um casulo denso de material.
 
