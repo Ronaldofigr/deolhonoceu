@@ -17,7 +17,7 @@ humanReviewed: true
 
 A Agência Espacial Europeia (ESA) publicou o Gaia Data Release 4, o maior conjunto de dados da missão até à data. Com base em 5,5 anos de observações e mais de 1,5 biliões de medições de cerca de 2,8 mil milhões de estrelas e outros objetos, o catálogo oferece o levantamento mais completo alguma vez feito da Via Láctea e das suas vizinhanças.
 
-Um dos destaques é a identificação de 23 novos buracos negros “dormentes” — objetos que não estão a acretar material de forma luminosa e, por isso, são extremamente difíceis de detetar. O Gaia descobriu-os através do “wobble” gravitacional que induzem nas estrelas companheiras. Todos têm mais de cinco massas solares; o mais massivo chega a cerca de 37 massas solares. Foi também identificado o buraco negro dormente mais próximo da Terra, a cerca de 650 anos-luz.
+Um dos destaques é a identificação de 23 novos buracos negros “dormentes”, objetos que não estão a acretar material de forma luminosa e, por isso, são extremamente difíceis de detetar. O Gaia descobriu-os através do “wobble” gravitacional que induzem nas estrelas companheiras. Todos têm mais de cinco massas solares; o mais massivo chega a cerca de 37 massas solares. Foi também identificado o buraco negro dormente mais próximo da Terra, a cerca de 650 anos-luz.
 
 Além dos buracos negros, o Gaia fornece o primeiro censo abrangente de gigantes gasosos temperados na Via Láctea, com dados robustos sobre cerca de 550 destes mundos. Entre eles há sistemas invulgares, incluindo um planeta do tipo “Tatooine” que orbita um sistema binário e um planeta muito jovem ainda em formação.
 
