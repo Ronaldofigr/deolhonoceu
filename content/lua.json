@@ -1,14 +1,14 @@
 {
-  "fase": "Lua Cheia",
-  "faseEn": "Full moon",
-  "iluminacao": 100,
-  "proximaFase": "Lua Cheia",
-  "proximaFaseData": "2026-12-23",
+  "fase": "Lua Gibosa Minguante",
+  "faseEn": "Waning gibbous moon",
+  "iluminacao": 99,
+  "proximaFase": "Quarto Minguante",
+  "proximaFaseData": "2026-12-30",
   "evento": "Chuva de meteoros Quadrantídeas (pico)",
   "eventoData": "2027-01-03",
   "nomeCultural": "Lua Fria",
   "mes": 12,
-  "atualizadoEm": "2026-12-23",
-  "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/FullMoon2010.jpg/800px-FullMoon2010.jpg",
-  "imagemCredito": "Gregory H. Revera / Wikimedia Commons / CC BY-SA 3.0"
+  "atualizadoEm": "2026-12-24",
+  "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/LRO_WAC_mosaic_global_color.jpg/1280px-LRO_WAC_mosaic_global_color.jpg",
+  "imagemCredito": "NASA/GSFC/Arizona State University"
 }
