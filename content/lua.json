@@ -1,14 +1,14 @@
 {
   "fase": "Lua Gibosa Minguante",
   "faseEn": "Waning gibbous moon",
-  "iluminacao": 99,
+  "iluminacao": 96,
   "proximaFase": "Quarto Minguante",
   "proximaFaseData": "2026-12-30",
   "evento": "Chuva de meteoros Quadrantídeas (pico)",
   "eventoData": "2027-01-03",
   "nomeCultural": "Lua Fria",
   "mes": 12,
-  "atualizadoEm": "2026-12-24",
+  "atualizadoEm": "2026-12-25",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/LRO_WAC_mosaic_global_color.jpg/1280px-LRO_WAC_mosaic_global_color.jpg",
   "imagemCredito": "NASA/GSFC/Arizona State University"
 }
