@@ -1,14 +1,14 @@
 {
   "fase": "Lua Minguante",
   "faseEn": "Waning crescent moon",
-  "iluminacao": 31,
+  "iluminacao": 23,
   "proximaFase": "Lua Nova",
   "proximaFaseData": "2027-01-07",
   "evento": "Chuva de meteoros Quadrantídeas (pico)",
   "eventoData": "2027-01-03",
   "nomeCultural": "Lua do Lobo",
   "mes": 1,
-  "atualizadoEm": "2027-01-01",
+  "atualizadoEm": "2027-01-02",
   "imagem": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Chang%27e_5_lunar_orbiter_image_of_the_Moon.jpg/1280px-Chang%27e_5_lunar_orbiter_image_of_the_Moon.jpg",
   "imagemCredito": "CNSA / Chang'e 5"
 }
